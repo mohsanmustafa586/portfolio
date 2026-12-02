@@ -251,7 +251,7 @@ document.getElementById('y').textContent=new Date().getFullYear();
 var hd=document.getElementById('hd');
 function sc(){hd.classList.toggle('sc',scrollY>16)}sc();addEventListener('scroll',sc,{passive:true});
 /* Photo: tries a local file first (save your photo as mohsan.jpg next to this page), then the Google URL. Falls back to the MM monogram. */
-var G='https://lh3.googleusercontent.com/a/ACg8ocKR684zmHoSdoN7yqXIZNKfvFEkrR5zcz_rqtOdNcA_47uAgzo0=',S=['mohsan.jpg',G+'s400-c',G+'s83-c-mo'],n=0,p=document.getElementById('pic');
+var G='https://lh3.googleusercontent.com/a/ACg8ocImAlPHkFkrhPjCzVYzEw_E3MEII-czHUM46WWcc2TyH3zZny6V=',S=['mohsan.jpg',G+'s400-c',G+'s288-c-no'],n=0,p=document.getElementById('pic');
 function nx(){if(n<S.length)p.src=S[n++];else p.remove()}
 p.onload=function(){p.classList.add('ok')};p.onerror=nx;nx();
 var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.1});
